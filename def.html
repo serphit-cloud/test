@@ -1,20 +1,313 @@
-<html>
+<!DOCTYPE html>
+<html lang="tr">
 <head>
-<title>Defaced By RootAyyildiz</title>
-<meta content="" name="author">
-<p align="center">
-<br><font face="" size="8" color="#E9E9E9">
-<span style="background-color: #bf1111">Turkish Defacer</span></font><body bgcolor="black"><br>
-<br>
-<br>
-<a
-<font color="#ab1313">
-&nbsp;<link href="https://fonts.googleapis.com/css?family=" rel='stylesheet' type='text/css'><img border="0" src="https://rootayyildiz1337.github.io/logo.png" width="500" height="273"><br></font><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"51f5c4b04a39432893bc62f5b8cb0db3","r":1,"spa":2}' crossorigin="anonymous"></script>
-</p>
-<center><div id=q><center><font size='8'><font face='' color="#149c93">
-Defaced By RootAyyildiz </font><font size='6'><center><div id=q><center>
-<font face='Iceland' color="#f4dc30"> <span lang="en-us">
-Kral Burda :)</span> </font></font></font><p>
-<font face="Iceland" size="4" color="#2773c4">t.me/</font><font face="" size="5" color="#2773c4">serphit</font></p><center>
-<div id=q><center>
-<font size='8' face="" color="#FFFFFF"><br>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DEFACED // RootAyyıldız</title>
+<style>
+  :root {
+    --red: #e30a17;
+    --red-dim: #8d0610;
+    --white: #f6f3ee;
+    --ink: #070708;
+    --muted: #b9b3aa;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html, body {
+    height: 100%;
+    background: var(--ink);
+    color: var(--white);
+    font-family: "Segoe UI", Arial, sans-serif;
+    overflow: hidden;
+  }
+
+  body {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    background:
+      radial-gradient(ellipse at 50% 42%, rgba(227, 10, 23, 0.22), transparent 46%),
+      radial-gradient(ellipse at 50% 100%, rgba(227, 10, 23, 0.12), transparent 40%),
+      #050506;
+  }
+
+  .vignette {
+    pointer-events: none;
+    position: fixed;
+    inset: 0;
+    background: radial-gradient(ellipse at center, transparent 42%, rgba(0,0,0,0.72) 100%);
+    z-index: 5;
+  }
+
+  .scan {
+    pointer-events: none;
+    position: fixed;
+    inset: 0;
+    z-index: 6;
+    background: repeating-linear-gradient(
+      to bottom,
+      rgba(255,255,255,0.035) 0px,
+      rgba(255,255,255,0.035) 1px,
+      transparent 2px,
+      transparent 4px
+    );
+    mix-blend-mode: overlay;
+    animation: flicker 4.5s infinite;
+  }
+
+  .sweep {
+    pointer-events: none;
+    position: fixed;
+    left: 0; right: 0;
+    height: 18vh;
+    z-index: 4;
+    background: linear-gradient(to bottom, transparent, rgba(227,10,23,0.08), transparent);
+    animation: sweep 7s linear infinite;
+  }
+
+  .frame {
+    position: relative;
+    z-index: 2;
+    width: min(1100px, 92vw);
+    text-align: center;
+    padding: 2vh 2vw 4vh;
+  }
+
+  .topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: Consolas, "Courier New", monospace;
+    font-size: clamp(11px, 1.3vw, 15px);
+    letter-spacing: 0.28em;
+    color: var(--muted);
+    text-transform: uppercase;
+    margin-bottom: 4vh;
+    opacity: 0.85;
+  }
+
+  .topbar b { color: var(--red); font-weight: 600; }
+
+  .mark {
+    width: clamp(92px, 12vw, 140px);
+    height: auto;
+    margin: 0 auto 2.2vh;
+    filter: drop-shadow(0 0 18px rgba(227,10,23,0.65));
+    animation: pulse 3.2s ease-in-out infinite;
+  }
+
+  .kicker {
+    font-family: Consolas, "Courier New", monospace;
+    letter-spacing: 0.62em;
+    font-size: clamp(12px, 1.5vw, 18px);
+    color: var(--white);
+    text-indent: 0.62em;
+    margin-bottom: 1.2vh;
+  }
+
+  h1 {
+    font-weight: 800;
+    font-size: clamp(52px, 9.4vw, 128px);
+    line-height: 0.86;
+    letter-spacing: -0.03em;
+    text-transform: uppercase;
+    position: relative;
+    color: var(--white);
+    text-shadow:
+      0 0 24px rgba(227,10,23,0.45),
+      0 8px 0 #3a0508;
+  }
+
+  h1 span {
+    display: block;
+    color: var(--red);
+    text-shadow:
+      0 0 28px rgba(227,10,23,0.75),
+      0 0 2px #fff;
+  }
+
+  h1::before,
+  h1::after {
+    content: "ROOT\A AYYILDIZ";
+    white-space: pre;
+    position: absolute;
+    left: 0; right: 0;
+    top: 0;
+    pointer-events: none;
+  }
+
+  h1::before {
+    color: #ff4d57;
+    animation: glitchA 3.4s infinite linear;
+    opacity: 0.7;
+  }
+
+  h1::after {
+    color: #7fd0ff;
+    animation: glitchB 2.7s infinite linear;
+    opacity: 0.45;
+  }
+
+  .rule {
+    width: min(520px, 70%);
+    height: 2px;
+    margin: 3vh auto 2.2vh;
+    background: linear-gradient(90deg, transparent, var(--red), #fff, var(--red), transparent);
+    box-shadow: 0 0 16px rgba(227,10,23,0.8);
+  }
+
+  .slogan {
+    font-size: clamp(18px, 2.5vw, 34px);
+    letter-spacing: 0.34em;
+    text-indent: 0.34em;
+    font-weight: 600;
+  }
+
+  .cause {
+    list-style: none;
+    margin: 2.4vh auto 0;
+    font-family: Consolas, "Courier New", monospace;
+    font-size: clamp(14px, 1.7vw, 22px);
+    letter-spacing: 0.16em;
+    line-height: 1.85;
+    color: #f4f0e8;
+  }
+
+  .cause li::before {
+    content: "// ";
+    color: var(--red);
+  }
+
+  .sig {
+    margin: 2.6vh auto 0;
+    width: min(640px, 100%);
+    border: 1px solid rgba(227,10,23,0.55);
+    background: rgba(8,8,10,0.72);
+    box-shadow: 0 0 0 1px rgba(255,255,255,0.04), 0 0 40px rgba(227,10,23,0.18);
+    text-align: left;
+    font-family: Consolas, "Courier New", monospace;
+  }
+
+  .sig head, .sig .hd {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 14px;
+    background: var(--red);
+    color: white;
+    letter-spacing: 0.22em;
+    font-size: 12px;
+  }
+
+  .sig .rows { padding: 12px 16px 14px; }
+
+  .sig p {
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    gap: 8px;
+    font-size: clamp(13px, 1.5vw, 16px);
+    line-height: 1.7;
+    color: #d9d4cc;
+  }
+
+  .sig p em {
+    font-style: normal;
+    color: #8d877e;
+    letter-spacing: 0.08em;
+  }
+
+  .sig p strong { color: var(--white); font-weight: 600; letter-spacing: 0.04em; }
+  .sig p strong.hot { color: #ff2a36; }
+
+  .blink {
+    display: inline-block;
+    width: 10px;
+    height: 1.05em;
+    background: var(--red);
+    transform: translateY(3px);
+    margin-left: 6px;
+    animation: blink 1s steps(1) infinite;
+  }
+
+  @keyframes blink { 50% { opacity: 0; } }
+
+  @keyframes pulse {
+    0%, 100% { transform: scale(1); filter: drop-shadow(0 0 12px rgba(227,10,23,0.45)); }
+    50% { transform: scale(1.035); filter: drop-shadow(0 0 26px rgba(227,10,23,0.85)); }
+  }
+
+  @keyframes flicker {
+    0%, 97%, 100% { opacity: 0.55; }
+    98% { opacity: 0.2; }
+    99% { opacity: 0.7; }
+  }
+
+  @keyframes sweep {
+    0% { top: -20vh; }
+    100% { top: 110vh; }
+  }
+
+  @keyframes glitchA {
+    0%, 86%, 100% { clip-path: inset(0 0 100% 0); transform: none; }
+    88% { clip-path: inset(12% 0 62% 0); transform: translate(-6px, 1px); }
+    90% { clip-path: inset(48% 0 20% 0); transform: translate(7px, -1px); }
+    92% { clip-path: inset(70% 0 8% 0); transform: translate(-4px, 0); }
+    94% { clip-path: inset(0 0 100% 0); transform: none; }
+  }
+
+  @keyframes glitchB {
+    0%, 90%, 100% { clip-path: inset(0 0 100% 0); transform: none; }
+    92% { clip-path: inset(30% 0 40% 0); transform: translate(5px, 0); }
+    94% { clip-path: inset(8% 0 72% 0); transform: translate(-7px, 1px); }
+    96% { clip-path: inset(0 0 100% 0); transform: none; }
+  }
+</style>
+</head>
+<body>
+  <div class="sweep"></div>
+  <div class="scan"></div>
+  <div class="vignette"></div>
+
+  <main class="frame">
+    <div class="topbar">
+      <span>SYS <b>//</b> BREACH</span>
+      <span><b>TR</b> — AY YILDIZ</span>
+      <span>NODE <b>1337</b></span>
+    </div>
+
+    <svg class="mark" viewBox="210 185 530 430" aria-hidden="true">
+      <defs>
+        <mask id="crescent">
+          <rect x="210" y="185" width="530" height="430" fill="black"/>
+          <circle cx="425" cy="400" r="200" fill="white"/>
+          <circle cx="475" cy="400" r="160" fill="black"/>
+        </mask>
+      </defs>
+      <circle cx="425" cy="400" r="200" fill="#e30a17" mask="url(#crescent)"/>
+      <polygon fill="#e30a17" points="648,328 664.2,377.8 716.5,377.8 674.2,408.5 690.3,458.3 648,427.5 605.7,458.3 621.9,408.5 579.5,377.8 631.8,377.8"/>
+    </svg>
+
+    <p class="kicker">DEFACED BY</p>
+    <h1>ROOT<span>AYYILDIZ</span></h1>
+    <div class="rule"></div>
+    <p class="slogan">Turkish DefaceR</p>
+
+    <ul class="cause">
+      <li>Palestine will be free</li>
+      <li>Gaza is not alone</li>
+      <li>Free Palestine, free humanity</li>
+    </ul>
+
+    <section class="sig">
+      <div class="hd"><span>SIGNATURE</span><span>OWNED</span></div>
+      <div class="rows">
+        <p><em>OPERATOR</em> <strong>ROOTAYYILDIZ</strong></p>
+        <p><em>CREW</em> <strong>AnonOttoman</strong></p>
+        <p><em>MARK</em> <strong>TÜRKİYE</strong></p>
+        <p><em>STATUS</em> <strong class="hot">Fucked<span class="blink"></span></strong></p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
